@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Studio | Portfolio</title>
+<link rel="stylesheet" href="/style.css" />
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "var(--color-on-error-container)",
+                        "surface-dim": "var(--color-surface-dim)",
+                        "secondary-container": "var(--color-secondary-container)",
+                        "tertiary": "var(--color-tertiary)",
+                        "on-primary": "var(--color-on-primary)",
+                        "outline": "var(--color-outline)",
+                        "on-secondary-container": "var(--color-on-secondary-container)",
+                        "primary": "var(--color-primary)",
+                        "inverse-on-surface": "var(--color-inverse-on-surface)",
+                        "on-tertiary-fixed-variant": "var(--color-on-tertiary-fixed-variant)",
+                        "surface": "var(--color-surface)",
+                        "on-secondary": "var(--color-on-secondary)",
+                        "on-error": "var(--color-on-error)",
+                        "on-primary-container": "var(--color-on-primary-container)",
+                        "on-background": "var(--color-on-background)",
+                        "primary-container": "var(--color-primary-container)",
+                        "tertiary-container": "var(--color-tertiary-container)",
+                        "primary-fixed": "var(--color-primary-fixed)",
+                        "on-secondary-fixed-variant": "var(--color-on-secondary-fixed-variant)",
+                        "surface-container-high": "var(--color-surface-container-high)",
+                        "on-primary-fixed-variant": "var(--color-on-primary-fixed-variant)",
+                        "on-tertiary": "var(--color-on-tertiary)",
+                        "tertiary-fixed": "var(--color-tertiary-fixed)",
+                        "surface-bright": "var(--color-surface-bright)",
+                        "surface-container": "var(--color-surface-container)",
+                        "secondary-fixed": "var(--color-secondary-fixed)",
+                        "inverse-primary": "var(--color-inverse-primary)",
+                        "on-tertiary-fixed": "var(--color-on-tertiary-fixed)",
+                        "on-surface-variant": "var(--color-on-surface-variant)",
+                        "on-primary-fixed": "var(--color-on-primary-fixed)",
+                        "surface-container-lowest": "var(--color-surface-container-lowest)",
+                        "background": "var(--color-background)",
+                        "surface-container-highest": "var(--color-surface-container-highest)",
+                        "tertiary-fixed-dim": "var(--color-tertiary-fixed-dim)",
+                        "secondary-fixed-dim": "var(--color-secondary-fixed-dim)",
+                        "error": "var(--color-error)",
+                        "on-secondary-fixed": "var(--color-on-secondary-fixed)",
+                        "secondary": "var(--color-secondary)",
+                        "primary-fixed-dim": "var(--color-primary-fixed-dim)",
+                        "on-surface": "var(--color-on-surface)",
+                        "error-container": "var(--color-error-container)",
+                        "inverse-surface": "var(--color-inverse-surface)",
+                        "outline-variant": "var(--color-outline-variant)",
+                        "on-tertiary-container": "var(--color-on-tertiary-container)",
+                        "surface-variant": "var(--color-surface-variant)",
+                        "surface-container-low": "var(--color-surface-container-low)",
+                        "surface-tint": "var(--color-surface-tint)"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "80px",
+                        "margin-mobile": "24px",
+                        "section-gap": "160px",
+                        "gutter": "32px",
+                        "unit": "8px",
+                        "container-max": "1440px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Hanken Grotesk"],
+                        "label-caps": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Bodoni Moda"],
+                        "display-mobile": ["Bodoni Moda"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "display-lg": ["Bodoni Moda"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["24px", { "lineHeight": "32px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["40px", { "lineHeight": "48px", "fontWeight": "500" }],
+                        "display-mobile": ["48px", { "lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-lg": ["84px", { "lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glow-effect {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at center, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+            filter: blur(80px);
+            z-index: 0;
+            pointer-events: none;
+        }
+        .project-card:hover .project-image {
+            filter: grayscale(0%);
+        }
+        .project-image {
+            filter: grayscale(100%);
+            transition: filter 0.5s ease;
+        }
+    </style>
+</head>
+<!-- Preloader Overlay -->
+<div id="loader" class="loader">
+  <div class="loader-content">
+    <div class="loader-spinner"></div>
+    <div class="loader-title">PRELOADING ANIMATION</div>
+    <div class="loader-bar-bg">
+      <div id="loader-bar" class="loader-bar"></div>
+    </div>
+    <div id="loader-text" class="loader-text">0%</div>
+  </div>
+</div>
+
+<body class="bg-background text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container overflow-x-hidden">
+<!-- Navigation (Shared Component) -->
+<div class="fixed top-6 left-0 right-0 z-50 flex justify-center px-4 pointer-events-none transition-all duration-500">
+<nav class="w-full max-w-container-max bg-surface-container/90 backdrop-blur-xl border border-outline-variant/30 rounded-full shadow-lg pointer-events-auto transition-all duration-300" id="main-nav">
+<div class="flex justify-between items-center h-16 px-6 md:px-8">
+<a class="font-headline-sm text-headline-sm font-bold text-primary dark:text-primary tracking-wider scale-95 active:scale-90 transition-transform" href="#">
+                VIVEK
+            </a>
+<div class="hidden md:flex items-center relative" id="nav-links">
+<!-- Sliding Background Pill -->
+<div id="nav-indicator" class="absolute top-0 bottom-0 left-0 bg-surface-variant rounded-full transition-all duration-300 ease-out opacity-0 pointer-events-none"></div>
+
+<a class="nav-item relative z-10 font-label-caps text-label-caps tracking-[0.15em] text-on-surface hover:text-primary transition-colors duration-300 px-5 py-2.5 rounded-full" href="#about">ABOUT</a>
+<a class="nav-item relative z-10 font-label-caps text-label-caps tracking-[0.15em] text-on-surface hover:text-primary transition-colors duration-300 px-5 py-2.5 rounded-full" href="#projects">PROJECTS</a>
+<a class="nav-item relative z-10 font-label-caps text-label-caps tracking-[0.15em] text-on-surface hover:text-primary transition-colors duration-300 px-5 py-2.5 rounded-full" href="#skills">SKILLS</a>
+<a class="nav-item relative z-10 font-label-caps text-label-caps tracking-[0.15em] text-on-surface hover:text-primary transition-colors duration-300 px-5 py-2.5 rounded-full" href="#experience">EXPERIENCE</a>
+<a class="nav-item relative z-10 font-label-caps text-label-caps tracking-[0.15em] text-on-surface hover:text-primary transition-colors duration-300 px-5 py-2.5 rounded-full" href="#contact">CONTACT</a>
+</div>
+<div class="hidden md:flex items-center gap-4">
+<a class="font-label-caps text-label-caps tracking-[0.15em] border border-surface-variant text-on-surface px-6 py-2.5 rounded-full hover:bg-surface-variant hover:text-on-surface transition-all duration-300 scale-95 active:scale-90" href="#contact">
+                HIRE ME
+            </a>
+</div>
+<button class="md:hidden text-on-surface p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+</div>
+<main>
+<!-- HERO SCROLL WRAPPER -->
+<div id="hero-scroll-wrapper" class="relative w-full" style="height: 1200vh; z-index: 10;">
+  <!-- Hero Section -->
+  <section class="sticky top-0 h-screen w-full flex items-center pt-20 overflow-hidden bg-[#1a1816]">
+<!-- Subtle atmospheric glow -->
+<div class="glow-effect top-1/4 left-1/4"></div>
+<div class="absolute inset-0 z-0 pointer-events-none">
+  <canvas id="animation-canvas" class="absolute inset-0 w-full h-full pointer-events-none"></canvas>
+<!-- Gradient overlay to blend image seamlessly into the #1a1816 background -->
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-[#1a1816]/50 to-[#1a1816]"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-[#1a1816] via-transparent to-[#1a1816]"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter mt-20 md:mt-0 pointer-events-none">
+<!-- Pointer events auto applied to content so buttons still work -->
+
+<div class="md:col-span-7 md:col-start-1 text-left pointer-events-auto mt-32 md:mt-64 md:-ml-12 relative z-20">
+<h1 class="text-4xl md:text-[60px] font-display-lg text-on-surface mb-8 tracking-tighter uppercase leading-[1.1]">
+                        APPLIED AI<br/>ENGINEER
+                    </h1>
+<div class="flex flex-col sm:flex-row items-center justify-start gap-6">
+<a class="w-full sm:w-auto px-8 py-4 bg-primary-container text-[#000000] font-label-caps text-label-caps tracking-[0.15em] rounded-full hover:bg-primary-fixed transition-colors duration-300 flex items-center justify-center gap-2" href="/vivek_AI.pdf" target="_blank" download>
+                            DOWNLOAD RESUME <span class="material-symbols-outlined text-[18px]">download</span>
+                        </a>
+<a class="w-full sm:w-auto px-8 py-4 border border-outline-variant text-on-surface font-label-caps text-label-caps tracking-[0.15em] rounded-full hover:bg-surface-variant transition-colors duration-300 flex items-center justify-center" href="#contact">
+                            LET'S TALK
+                        </a>
+</div>
+</div>
+</div>
+  </section>
+</div>
+<!-- About Section -->
+<section class="py-section-gap relative bg-surface-container-lowest border-t border-outline-variant/10" id="about">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-5 relative flex flex-col">
+<span class="absolute -top-10 -left-4 text-[120px] font-display-lg text-surface-container-highest opacity-50 select-none z-0">01</span>
+<h2 class="relative z-10 font-headline-lg text-headline-lg text-on-surface uppercase tracking-wide mb-8">About Me</h2>
+<div class="flex-1 border border-outline-variant/30 p-2 bg-background relative z-10 rounded-3xl">
+<img class="w-full h-full object-cover rounded-2xl" data-alt="Animated Character" src="download.png"/>
+</div>
+</div>
+<div class="md:col-span-6 md:col-start-7 flex flex-col pt-[80px]">
+<h3 class="font-headline-sm text-headline-sm text-primary-container mb-6 uppercase tracking-widest">Vivek Kumar Gupta</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6 leading-relaxed">
+                        I am a Software Development and AI Engineer with experience building AI applications and scalable backend systems using Python, FastAPI, LangGraph, RAG, Amazon Bedrock, and MCP.
+                    </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 leading-relaxed">
+                        Currently working as an SDE Intern at Yulu. I specialize in designing and deploying scalable LLM-based architectures and robust microservices that drive real-world impact.
+                    </p>
+<div class="grid grid-cols-2 gap-8 border-t border-outline-variant/30 pt-8">
+<div>
+<span class="block font-label-caps text-label-caps text-on-surface-variant mb-2">Education</span>
+<ul class="space-y-2 font-body-md text-body-md text-on-surface">
+<li>B.Tech in Mathematics and Computing</li>
+<li>IIIT Bhagalpur (2023-2027)</li>
+<li>CGPA: 7.78</li>
+</ul>
+</div>
+<div>
+<span class="block font-label-caps text-label-caps text-on-surface-variant mb-2">Location</span>
+<ul class="space-y-2 font-body-md text-body-md text-on-surface">
+<li>Kushinagar, Uttar Pradesh</li>
+<li>India</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Projects Section -->
+<section class="py-section-gap relative bg-background" id="projects">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="relative mb-24 reveal-up">
+<span class="absolute -top-10 -left-4 text-[120px] font-display-lg text-surface-container-highest opacity-50 select-none z-0">02</span>
+<h2 class="relative z-10 font-headline-lg text-headline-lg text-on-surface uppercase tracking-wide border-b border-outline-variant/30 pb-4">Projects</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-y-32 gap-x-gutter">
+<!-- Project 1 (Asymmetric Left) -->
+<div class="md:col-span-8 md:col-start-1 group project-card relative reveal-up">
+<div class="glow-effect opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+<a href="https://youtu.be/BmgxxYgoSXs" target="_blank" class="block relative z-10 border border-outline-variant/30 overflow-hidden bg-surface-container rounded-3xl cursor-pointer">
+<div class="aspect-[16/9] w-full overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover project-image transform group-hover:scale-105 transition-transform duration-1000" data-alt="A striking digital presentation of a luxury brand identity. High-contrast minimalist design with deep blacks and stark whites. Elegant typography and refined visual elements arranged in an editorial layout. Sophisticated lighting creating a premium, exclusive mood. Perfect for showcasing a high-end Aura brand case study." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXj6P5BqIHXYStcN1ehRlRN3DMrLtv1cYqWE1X9-jCHBducagkBwxVQkK0UVOVUzr8NN5ZVPUu2v6D6rcBxaHg11O68hT6SpYN0IsAkhXRd1rTT3CaC6hnsQS9XYv9FUT0r1MYzk7yWNZ-41SVeWX2tm6WJxJhnO9rpx-ZVhQZ5nzg9ISgIq5-pjcyo63TejyWAUkx_-bFNNQ95oTn5hQWI5D_xNbQpcLWbH4Tuk3ai9-st6_EGkc"/>
+</div>
+</a>
+<div class="mt-6 flex justify-between items-end">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">
+    <a href="https://youtu.be/BmgxxYgoSXs" target="_blank" class="hover:text-primary transition-colors">Intelligent Customer Support Chatbot</a>
+</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-4">Cost-Optimized LangGraph System</p>
+</div>
+<a href="https://youtu.be/BmgxxYgoSXs" target="_blank" class="material-symbols-outlined text-primary-container transform -translate-x-4 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-500">arrow_forward</a>
+</div>
+</div>
+<!-- Project 2 (Asymmetric Right) -->
+<div class="md:col-span-8 md:col-start-5 group project-card relative reveal-up">
+<div class="glow-effect opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+<a href="https://adaptive-rag-one.vercel.app/" target="_blank" class="block relative z-10 border border-outline-variant/30 overflow-hidden bg-surface-container rounded-3xl cursor-pointer">
+<div class="aspect-[16/9] w-full overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover project-image transform group-hover:scale-105 transition-transform duration-1000" data-alt="A sleek, modern SaaS platform dashboard interface displayed on a dark background. Deep charcoal hues with vibrant, data-driven visualization accents in gold and muted blue. Clean, technical UI elements demonstrating complexity simplified into elegant design. High-end tech aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeASFYbe_dYa8NoWYUUxJQENEhfzhXFioqWKTE5ekxA4K3NEW7_LG1Chfttpl2ax24AVZmNloxcH8lVn8UL0_hfRUrA1YR3q6KdHi-1W8Lf0J3L6zZEC6AmHDfmhDFdUYEZ5LEgfBPKl_dUrl6Ju8ig_DjYy4N8BcKuufo3Vs6lspW3jxAgTAO664sTQw-SXp5aLmD3aMfXB4qRUnFgBYtpOHBxF5u2-8ejPHwx1wNpSjxRg7u9pg"/>
+</div>
+</a>
+<div class="mt-6 flex justify-between items-end">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">
+    <a href="https://adaptive-rag-one.vercel.app/" target="_blank" class="hover:text-primary transition-colors">Adaptive-RAG</a>
+</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-4">Intelligent Generation System</p>
+</div>
+<a href="https://adaptive-rag-one.vercel.app/" target="_blank" class="material-symbols-outlined text-primary-container transform -translate-x-4 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-500">arrow_forward</a>
+</div>
+</div>
+<!-- Project 3 (Centered Wide) -->
+<div class="md:col-span-8 md:col-start-1 group project-card relative reveal-up">
+<div class="glow-effect opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+<a href="https://lead-flow-crm-ai-powered-lead-manag.vercel.app/" target="_blank" class="block relative z-10 border border-outline-variant/30 overflow-hidden bg-surface-container rounded-3xl cursor-pointer">
+<div class="aspect-[16/9] w-full overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover project-image transform group-hover:scale-105 transition-transform duration-1000" data-alt="A cinematic, architectural visualization of a modern brutalist concrete structure set against a dark, moody twilight sky. Warm, ember-like interior lighting spills out from expansive geometric windows, creating a striking contrast with the deep cool shadows. Minimalist, premium aesthetic conveying luxury real estate." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYb-q2Ex7ExuO_x66M4RJtZYp2mgf-2TFfZED9jAPdjArTpA_yw5EEf7pjJaDqcpZjPrUsuFeaQS1OuU9j2L40izubyPwX1hyMbvplaTJIwycOEcUFGO76HQi8a_86Iy9CenBV2ANwHuCJpmviC4Y99RT6d6jlbAP_zC4NPpDkV-KPjfKeMADj_MOui3UJJLfoZym_-lkzfdDd5pz1gEFwN7EntLoRxQ-s-ugUhySixA_L1q9wvEA"/>
+</div>
+</a>
+<div class="mt-6 flex justify-between items-end">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">
+    <a href="https://lead-flow-crm-ai-powered-lead-manag.vercel.app/" target="_blank" class="hover:text-primary transition-colors">LeadFlow CRM</a>
+</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant mb-4">AI-Powered Lead Management</p>
+</div>
+<a href="https://lead-flow-crm-ai-powered-lead-manag.vercel.app/" target="_blank" class="material-symbols-outlined text-primary-container transform -translate-x-4 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-500">arrow_forward</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="py-section-gap relative bg-background" id="skills">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-12 relative mb-16">
+<span class="absolute -top-10 -left-4 text-[120px] font-display-lg text-surface-container-highest opacity-50 select-none z-0">03</span>
+<h2 class="relative z-10 font-headline-lg text-headline-lg text-on-surface uppercase tracking-wide border-b border-outline-variant/30 pb-4">Technical Skills</h2>
+</div>
+<div class="md:col-span-4 border border-outline-variant/30 p-8 bg-surface-container hover:bg-surface-container-high transition-colors rounded-3xl">
+<h3 class="font-headline-sm text-headline-sm text-primary-container mb-4">AI & Machine Learning</h3>
+<ul class="space-y-2 font-body-md text-body-md text-on-surface-variant">
+<li>LangChain / LangGraph</li>
+<li>Amazon Bedrock / MCP / RAG</li>
+<li>Scikit-learn / TensorFlow</li>
+<li>FAISS / Chroma / Pinecone</li>
+</ul>
+</div>
+<div class="md:col-span-4 border border-outline-variant/30 p-8 bg-surface-container hover:bg-surface-container-high transition-colors rounded-3xl">
+<h3 class="font-headline-sm text-headline-sm text-primary-container mb-4">Engineering</h3>
+<ul class="space-y-2 font-body-md text-body-md text-on-surface-variant">
+<li>Python / C++ / SQL</li>
+<li>FastAPI / REST APIs</li>
+<li>Node.js / Express.js</li>
+<li>PostgreSQL / MySQL / Redis</li>
+</ul>
+</div>
+<div class="md:col-span-4 border border-outline-variant/30 p-8 bg-surface-container hover:bg-surface-container-high transition-colors rounded-3xl">
+<h3 class="font-headline-sm text-headline-sm text-primary-container mb-4">Tools & Platforms</h3>
+<ul class="space-y-2 font-body-md text-body-md text-on-surface-variant">
+<li>Docker / Git / AWS</li>
+<li>LangSmith / Observability</li>
+<li>Guardrails / Evals</li>
+<li>AI Agents / Prompt Eng.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<!-- Experience Section -->
+<section class="py-section-gap relative bg-surface-container-lowest border-t border-outline-variant/10" id="experience">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="relative mb-24">
+<span class="absolute -top-10 -left-4 text-[120px] font-display-lg text-surface-container-highest opacity-50 select-none z-0">04</span>
+<h2 class="relative z-10 font-headline-lg text-headline-lg text-on-surface uppercase tracking-wide border-b border-outline-variant/30 pb-4">Experience</h2>
+</div>
+<div class="space-y-12">
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter border-b border-outline-variant/10 pb-12">
+        <div class="md:col-span-4">
+            <p class="font-label-caps text-label-caps text-primary-container tracking-widest">JUN 2026 - PRESENT</p>
+            <h3 class="font-headline-sm text-headline-sm text-on-surface mt-2">SDE Intern</h3>
+            <p class="font-body-md text-on-surface-variant mt-1">Yulu Bikes Pvt. Ltd.</p>
+        </div>
+        <div class="md:col-span-8">
+            <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                Developed and integrated 5+ REST APIs using Node.js, Express.js, PostgreSQL, and Redis for production logistics applications within a microservices architecture. Designed a Redis + Lua-based Round Robin assignment engine supporting concurrent alert routing, configurable agent limits, and audit logging.
+            </p>
+        </div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter border-b border-outline-variant/10 pb-12">
+        <div class="md:col-span-4">
+            <p class="font-label-caps text-label-caps text-primary-container tracking-widest">MAR 2025 - JUL 2025</p>
+            <h3 class="font-headline-sm text-headline-sm text-on-surface mt-2">AI Response Evaluator</h3>
+            <p class="font-body-md text-on-surface-variant mt-1">Outlier (Freelance)</p>
+        </div>
+        <div class="md:col-span-8">
+            <p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                Evaluated 500+ LLM responses, identifying hallucinations, reasoning errors, and safety issues across coding, multilingual, and factual tasks using standardized evaluation rubrics to improve generative AI quality.
+            </p>
+        </div>
+    </div>
+</div>
+</div>
+</section>
+
+<!-- Achievements Section -->
+<section class="py-section-gap relative bg-background border-t border-outline-variant/10" id="achievements">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-12 relative mb-16">
+<span class="absolute -top-10 -left-4 text-[120px] font-display-lg text-surface-container-highest opacity-50 select-none z-0">05</span>
+<h2 class="relative z-10 font-headline-lg text-headline-lg text-on-surface uppercase tracking-wide border-b border-outline-variant/30 pb-4">Achievements</h2>
+</div>
+<div class="md:col-span-4 flex items-start gap-4 border border-outline-variant/30 p-6 bg-surface-container hover:bg-surface-container-high transition-colors rounded-3xl">
+    <span class="material-symbols-outlined text-4xl text-primary-container">emoji_events</span>
+    <div>
+        <h3 class="font-headline-sm text-[20px] text-on-surface mb-2">1st Place Hackathon</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">Cognithon'26 (Enyugma) national-level 36-hour hackathon at IIIT Bhagalpur.</p>
+    </div>
+</div>
+<div class="md:col-span-4 flex items-start gap-4 border border-outline-variant/30 p-6 bg-surface-container hover:bg-surface-container-high transition-colors rounded-3xl">
+    <span class="material-symbols-outlined text-4xl text-primary-container">trending_up</span>
+    <div>
+        <h3 class="font-headline-sm text-[20px] text-on-surface mb-2">LeetCode 1694 Rating</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">Achieved a maximum contest rating of 1694 on LeetCode.</p>
+    </div>
+</div>
+<div class="md:col-span-4 flex items-start gap-4 border border-outline-variant/30 p-6 bg-surface-container hover:bg-surface-container-high transition-colors rounded-3xl">
+    <span class="material-symbols-outlined text-4xl text-primary-container">code_blocks</span>
+    <div>
+        <h3 class="font-headline-sm text-[20px] text-on-surface mb-2">600+ DSA Problems</h3>
+        <p class="font-body-md text-body-md text-on-surface-variant">Solved across multiple coding platforms like LeetCode and Codolio.</p>
+    </div>
+</div>
+</div>
+</section>
+
+<!-- Contact Section -->
+<section class="py-section-gap relative bg-background border-t border-outline-variant/10" id="contact">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<span class="block text-[80px] font-display-lg text-surface-container-highest opacity-30 select-none mb-[-40px]">06</span>
+<h2 class="font-display-mobile md:font-display-lg text-display-mobile md:text-display-lg text-on-surface mb-12 tracking-tighter uppercase relative z-10">
+                    contact me
+                </h2>
+<div class="max-w-2xl mx-auto">
+<form action="https://formsubmit.co/vivekgupta67848@gmail.com" method="POST" class="space-y-8 text-left">
+<div class="relative">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/50 focus:border-primary-container focus:ring-0 text-on-surface font-body-lg px-0 py-4 placeholder:text-on-surface-variant/50 transition-colors" id="name" name="name" placeholder="Your Name" type="text" required/>
+</div>
+<div class="relative">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/50 focus:border-primary-container focus:ring-0 text-on-surface font-body-lg px-0 py-4 placeholder:text-on-surface-variant/50 transition-colors" id="email" name="email" placeholder="Email Address" type="email" required/>
+</div>
+<div class="relative">
+<textarea class="w-full bg-transparent border-0 border-b border-outline-variant/50 focus:border-primary-container focus:ring-0 text-on-surface font-body-lg px-0 py-4 placeholder:text-on-surface-variant/50 transition-colors resize-none" id="message" name="message" placeholder="Your Message" rows="4" required></textarea>
+</div>
+<button class="w-full sm:w-auto px-12 py-4 bg-primary-container text-[#000000] font-label-caps text-label-caps tracking-[0.15em] rounded-full hover:bg-primary-fixed transition-colors duration-300" type="submit">
+                            SEND
+                        </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-surface-container-lowest w-full py-20 px-margin-desktop border-t border-outline-variant/20 flat no shadows flex flex-col md:flex-row justify-between items-center gap-8 max-w-container-max mx-auto">
+<div class="font-headline-sm text-headline-sm text-on-surface uppercase">
+            VIVEK KUMAR GUPTA
+        </div>
+<div class="flex gap-6 font-body-md text-body-md font-label-caps text-label-caps">
+<a class="text-on-surface-variant hover:text-on-surface hover:text-primary transition-colors duration-300 underline-offset-4 hover:underline" target="_blank" href="https://github.com/vivek34561">GitHub</a>
+<a class="text-on-surface-variant hover:text-on-surface hover:text-primary transition-colors duration-300 underline-offset-4 hover:underline" target="_blank" href="mailto:vivekgupta3749@gmail.com">Email</a>
+<a class="text-on-surface-variant hover:text-on-surface hover:text-primary transition-colors duration-300 underline-offset-4 hover:underline" target="_blank" href="https://leetcode.com/u/vivekgupta1738/">LeetCode</a>
+<a class="text-on-surface-variant hover:text-on-surface hover:text-primary transition-colors duration-300 underline-offset-4 hover:underline" target="_blank" href="https://www.linkedin.com/">LinkedIn</a>
+</div>
+<div class="font-body-md text-body-md font-label-caps text-label-caps text-on-surface-variant">
+            © 2026 VIVEK KUMAR GUPTA. ALL RIGHTS RESERVED.
+        </div>
+</footer>
+<script>
+        // Simple header scroll effect
+        const nav = document.getElementById('main-nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-lg', 'bg-background/90');
+                nav.classList.remove('bg-background/80');
+            } else {
+                nav.classList.remove('shadow-lg', 'bg-background/90');
+                nav.classList.add('bg-background/80');
+            }
+        });
+    </script>
+  <script type="module" src="/main.js"></script>
+</body></html>

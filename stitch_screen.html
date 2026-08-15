@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Studio | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#ffdad6",
+                        "surface-dim": "#121414",
+                        "secondary-container": "#474746",
+                        "tertiary": "#d0cecd",
+                        "on-primary": "#3c2f00",
+                        "outline": "#99907c",
+                        "on-secondary-container": "#b7b5b4",
+                        "primary": "#f2ca50",
+                        "inverse-on-surface": "#2f3131",
+                        "on-tertiary-fixed-variant": "#474646",
+                        "surface": "#121414",
+                        "on-secondary": "#313030",
+                        "on-error": "#690005",
+                        "on-primary-container": "#554300",
+                        "on-background": "#e2e2e2",
+                        "primary-container": "#d4af37",
+                        "tertiary-container": "#b5b2b2",
+                        "primary-fixed": "#ffe088",
+                        "on-secondary-fixed-variant": "#474746",
+                        "surface-container-high": "#282a2b",
+                        "on-primary-fixed-variant": "#574500",
+                        "on-tertiary": "#313030",
+                        "tertiary-fixed": "#e5e2e1",
+                        "surface-bright": "#38393a",
+                        "surface-container": "#1e2020",
+                        "secondary-fixed": "#e5e2e1",
+                        "inverse-primary": "#735c00",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "on-surface-variant": "#d0c5af",
+                        "on-primary-fixed": "#241a00",
+                        "surface-container-lowest": "#0c0f0f",
+                        "background": "#121414",
+                        "surface-container-highest": "#333535",
+                        "tertiary-fixed-dim": "#c9c6c5",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "error": "#ffb4ab",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "secondary": "#c8c6c5",
+                        "primary-fixed-dim": "#e9c349",
+                        "on-surface": "#e2e2e2",
+                        "error-container": "#93000a",
+                        "inverse-surface": "#e2e2e2",
+                        "outline-variant": "#4d4635",
+                        "on-tertiary-container": "#454545",
+                        "surface-variant": "#333535",
+                        "surface-container-low": "#1a1c1c",
+                        "surface-tint": "#e9c349"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-desktop": "80px",
+                        "margin-mobile": "24px",
+                        "section-gap": "160px",
+                        "gutter": "32px",
+                        "unit": "8px",
+                        "container-max": "1440px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Hanken Grotesk"],
+                        "label-caps": ["Hanken Grotesk"],
+                        "body-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Bodoni Moda"],
+                        "display-mobile": ["Bodoni Moda"],
+                        "body-lg": ["Hanken Grotesk"],
+                        "display-lg": ["Bodoni Moda"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["24px", { "lineHeight": "32px", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.15em", "fontWeight": "700" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-lg": ["40px", { "lineHeight": "48px", "fontWeight": "500" }],
+                        "display-mobile": ["48px", { "lineHeight": "52px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "display-lg": ["84px", { "lineHeight": "92px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .glow-effect {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at center, rgba(212, 175, 55, 0.1) 0%, transparent 70%);
+            filter: blur(80px);
+            z-index: 0;
+            pointer-events: none;
+        }
+        .project-card:hover .project-image {
+            filter: grayscale(0%);
+        }
+        .project-image {
+            filter: grayscale(100%);
+            transition: filter 0.5s ease;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container overflow-x-hidden">
+<!-- Navigation (Shared Component) -->
+<nav class="sticky top-0 w-full z-50 border-b border-outline-variant/30 flat no shadows bg-background/80 backdrop-blur-xl transition-all duration-300" id="main-nav">
+<div class="flex justify-between items-center h-20 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<a class="font-headline-sm text-headline-sm font-bold text-primary dark:text-primary tracking-wider scale-95 active:scale-90 transition-transform" href="#">
+                STUDIO
+            </a>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-caps text-label-caps tracking-[0.15em] text-on-surface-variant hover:text-primary transition-colors duration-300" href="#work">WORK</a>
+<a class="font-label-caps text-label-caps tracking-[0.15em] text-on-surface-variant hover:text-primary transition-colors duration-300" href="#about">ABOUT</a>
+<a class="font-label-caps text-label-caps tracking-[0.15em] text-on-surface-variant hover:text-primary transition-colors duration-300" href="#contact">CONTACT</a>
+</div>
+<a class="hidden md:inline-flex font-label-caps text-label-caps tracking-[0.15em] border border-surface-variant text-on-surface px-6 py-3 hover:bg-surface-variant hover:text-on-surface transition-all duration-300 scale-95 active:scale-90" href="#contact">
+                HIRE ME
+            </a>
+<button class="md:hidden text-on-surface p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center pt-20 pb-section-gap overflow-hidden bg-[#1a1816]">
+<!-- Subtle atmospheric glow -->
+<div class="glow-effect top-1/4 left-1/4"></div>
+<div class="absolute inset-0 z-0">
+<img alt="Hero background portrait" class="w-full h-full object-cover object-top opacity-60 mix-blend-luminosity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDw8RQ0_FnECNpa1GLwIeN1gmO6vvcMfALVoBZzJVX5Bgy296z95XVNwPCQ_J12219n2JmKYKgf91wSZaejSvcfz_V5RRSNSdRiDYvvCIeTxLUD81yNFPBl6ZL9Iqh4-sVwY0vUL3zHQBun_EtmKrXxbpsvCHgSf1i47Aqkad-xzqrei1Ur19m6NqT0Nq68ReGWEyFxj56iw5VpFrL6HrqvKJ1G8bddgvLgBhB6Y3COur4g3otMyUYipKNEFW2xJo2I"/>
+<!-- Gradient overlay to blend image seamlessly into the #1a1816 background -->
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-[#1a1816]/50 to-[#1a1816]"></div>
+<div class="absolute inset-0 bg-gradient-to-r from-[#1a1816] via-transparent to-[#1a1816]"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter mt-20 md:mt-0">
+<div class="md:col-span-10 md:col-start-2 text-center">
+<h1 class="font-display-mobile md:font-display-lg text-display-mobile md:text-display-lg text-on-surface mb-8 tracking-tighter uppercase leading-[0.9]">
+                        Creating Digital Experiences <br class="hidden md:block"/>That Matter.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-12">
+                        Multidisciplinary Designer &amp; Developer focusing on premium digital solutions. Blending technical precision with striking visual aesthetics.
+                    </p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-6">
+<a class="w-full sm:w-auto px-8 py-4 bg-primary-container text-[#000000] font-label-caps text-label-caps tracking-[0.15em] hover:bg-primary-fixed transition-colors duration-300" href="#work">
+                            VIEW MY WORK
+                        </a>
+<a class="w-full sm:w-auto px-8 py-4 border border-outline-variant text-on-surface font-label-caps text-label-caps tracking-[0.15em] hover:bg-surface-variant transition-colors duration-300" href="#contact">
+                            LET'S TALK
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<!-- Work Section -->
+<section class="py-section-gap relative bg-background" id="work">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="relative mb-24">
+<span class="absolute -top-10 -left-4 text-[120px] font-display-lg text-surface-container-highest opacity-50 select-none z-0">01</span>
+<h2 class="relative z-10 font-headline-lg text-headline-lg text-on-surface uppercase tracking-wide border-b border-outline-variant/30 pb-4">Selected Works</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-y-32 gap-x-gutter">
+<!-- Project 1 (Asymmetric Left) -->
+<div class="md:col-span-8 md:col-start-1 group project-card relative">
+<div class="glow-effect opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+<div class="relative z-10 border border-outline-variant/30 overflow-hidden bg-surface-container">
+<div class="aspect-[16/9] w-full overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover project-image transform group-hover:scale-105 transition-transform duration-1000" data-alt="A striking digital presentation of a luxury brand identity. High-contrast minimalist design with deep blacks and stark whites. Elegant typography and refined visual elements arranged in an editorial layout. Sophisticated lighting creating a premium, exclusive mood. Perfect for showcasing a high-end Aura brand case study." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXj6P5BqIHXYStcN1ehRlRN3DMrLtv1cYqWE1X9-jCHBducagkBwxVQkK0UVOVUzr8NN5ZVPUu2v6D6rcBxaHg11O68hT6SpYN0IsAkhXRd1rTT3CaC6hnsQS9XYv9FUT0r1MYzk7yWNZ-41SVeWX2tm6WJxJhnO9rpx-ZVhQZ5nzg9ISgIq5-pjcyo63TejyWAUkx_-bFNNQ95oTn5hQWI5D_xNbQpcLWbH4Tuk3ai9-st6_EGkc"/>
+</div>
+</div>
+<div class="mt-6 flex justify-between items-end">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Aura Luxury Brand</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Identity &amp; Digital Platform</p>
+</div>
+<span class="material-symbols-outlined text-primary-container transform -translate-x-4 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-500">arrow_forward</span>
+</div>
+</div>
+<!-- Project 2 (Asymmetric Right) -->
+<div class="md:col-span-7 md:col-start-6 group project-card relative">
+<div class="glow-effect opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+<div class="relative z-10 border border-outline-variant/30 overflow-hidden bg-surface-container">
+<div class="aspect-[4/3] w-full overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover project-image transform group-hover:scale-105 transition-transform duration-1000" data-alt="A sleek, modern SaaS platform dashboard interface displayed on a dark background. Deep charcoal hues with vibrant, data-driven visualization accents in gold and muted blue. Clean, technical UI elements demonstrating complexity simplified into elegant design. High-end tech aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDeASFYbe_dYa8NoWYUUxJQENEhfzhXFioqWKTE5ekxA4K3NEW7_LG1Chfttpl2ax24AVZmNloxcH8lVn8UL0_hfRUrA1YR3q6KdHi-1W8Lf0J3L6zZEC6AmHDfmhDFdUYEZ5LEgfBPKl_dUrl6Ju8ig_DjYy4N8BcKuufo3Vs6lspW3jxAgTAO664sTQw-SXp5aLmD3aMfXB4qRUnFgBYtpOHBxF5u2-8ejPHwx1wNpSjxRg7u9pg"/>
+</div>
+</div>
+<div class="mt-6 flex justify-between items-end">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Quantum SaaS</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Product Design</p>
+</div>
+<span class="material-symbols-outlined text-primary-container transform -translate-x-4 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-500">arrow_forward</span>
+</div>
+</div>
+<!-- Project 3 (Centered Wide) -->
+<div class="md:col-span-10 md:col-start-2 group project-card relative">
+<div class="glow-effect opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+<div class="relative z-10 border border-outline-variant/30 overflow-hidden bg-surface-container">
+<div class="aspect-[21/9] w-full overflow-hidden bg-surface-container-highest">
+<img class="w-full h-full object-cover project-image transform group-hover:scale-105 transition-transform duration-1000" data-alt="A cinematic, architectural visualization of a modern brutalist concrete structure set against a dark, moody twilight sky. Warm, ember-like interior lighting spills out from expansive geometric windows, creating a striking contrast with the deep cool shadows. Minimalist, premium aesthetic conveying luxury real estate." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYb-q2Ex7ExuO_x66M4RJtZYp2mgf-2TFfZED9jAPdjArTpA_yw5EEf7pjJaDqcpZjPrUsuFeaQS1OuU9j2L40izubyPwX1hyMbvplaTJIwycOEcUFGO76HQi8a_86Iy9CenBV2ANwHuCJpmviC4Y99RT6d6jlbAP_zC4NPpDkV-KPjfKeMADj_MOui3UJJLfoZym_-lkzfdDd5pz1gEFwN7EntLoRxQ-s-ugUhySixA_L1q9wvEA"/>
+</div>
+</div>
+<div class="mt-6 flex justify-between items-end">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface mb-2">Elysian Architecture</h3>
+<p class="font-label-caps text-label-caps text-on-surface-variant">Web Experience</p>
+</div>
+<span class="material-symbols-outlined text-primary-container transform -translate-x-4 opacity-0 group-hover:translate-x-0 group-hover:opacity-100 transition-all duration-500">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-section-gap relative bg-surface-container-lowest border-t border-outline-variant/10" id="about">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-5 relative">
+<span class="absolute -top-10 -left-4 text-[120px] font-display-lg text-surface-container-highest opacity-50 select-none z-0">02</span>
+<h2 class="relative z-10 font-headline-lg text-headline-lg text-on-surface uppercase tracking-wide mb-8">The Studio</h2>
+<div class="border border-outline-variant/30 p-2 bg-background relative z-10">
+<img class="w-full aspect-[3/4] object-cover grayscale" data-alt="A black and white, high-contrast portrait of a creative workspace. Minimalist desk setup with a sleek monitor displaying code and design elements. Dramatic, directional lighting highlighting the textures of a dark wood desk and brushed metal accessories. Professional, focused, and premium atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDdX19xpO0xV8vuDTx5QPcLkeZabvlnR7ZXw59Pz7ibTVTxeoWGdF1dHuFVyHZ2hoUIiE-lEfiZ9osaMUIB92b-M8hglkDsXwT9MQdPjeMQMBuVUU4ZTqFgg8XTBatHJ5_iJV8BNFYUI9XDgQzDHo5ui0v-gY_1mpXwC9CfXbyhCpPrj_ruZvKEsv03KKmdwXS_9T9w1A77V4wJx4HvfeUDl2q50dqpMv0PAvHF8xt2slW-EdjbhOA"/>
+</div>
+</div>
+<div class="md:col-span-6 md:col-start-7 flex flex-col justify-center">
+<h3 class="font-headline-sm text-headline-sm text-primary-container mb-6 uppercase tracking-widest">Premium design meets technical excellence.</h3>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6 leading-relaxed">
+                        I operate at the intersection of stark minimalism and robust engineering. Every digital experience crafted is a deliberate exercise in removing the superfluous to reveal the essential core of a brand.
+                    </p>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-12 leading-relaxed">
+                        By leveraging cinematic depth, strict typographic hierarchies, and performant technologies, I build platforms that not only look expensive but function flawlessly under pressure.
+                    </p>
+<div class="grid grid-cols-2 gap-8 border-t border-outline-variant/30 pt-8">
+<div>
+<span class="block font-label-caps text-label-caps text-on-surface-variant mb-2">Capabilities</span>
+<ul class="space-y-2 font-body-md text-body-md text-on-surface">
+<li>Art Direction</li>
+<li>UI/UX Design</li>
+<li>Creative Coding</li>
+</ul>
+</div>
+<div>
+<span class="block font-label-caps text-label-caps text-on-surface-variant mb-2">Technologies</span>
+<ul class="space-y-2 font-body-md text-body-md text-on-surface">
+<li>React / Next.js</li>
+<li>WebGL / Three.js</li>
+<li>Tailwind CSS</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-section-gap relative bg-background" id="contact">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<span class="block text-[80px] font-display-lg text-surface-container-highest opacity-30 select-none mb-[-40px]">03</span>
+<h2 class="font-display-mobile md:font-display-lg text-display-mobile md:text-display-lg text-on-surface mb-12 tracking-tighter uppercase relative z-10">
+                    Ready to start <br/>your next project?
+                </h2>
+<div class="max-w-2xl mx-auto">
+<form class="space-y-8 text-left">
+<div class="relative">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/50 focus:border-primary-container focus:ring-0 text-on-surface font-body-lg px-0 py-4 placeholder:text-on-surface-variant/50 transition-colors" id="name" placeholder="Your Name" type="text"/>
+</div>
+<div class="relative">
+<input class="w-full bg-transparent border-0 border-b border-outline-variant/50 focus:border-primary-container focus:ring-0 text-on-surface font-body-lg px-0 py-4 placeholder:text-on-surface-variant/50 transition-colors" id="email" placeholder="Email Address" type="email"/>
+</div>
+<div class="relative">
+<textarea class="w-full bg-transparent border-0 border-b border-outline-variant/50 focus:border-primary-container focus:ring-0 text-on-surface font-body-lg px-0 py-4 placeholder:text-on-surface-variant/50 transition-colors resize-none" id="message" placeholder="Project Details" rows="4"></textarea>
+</div>
+<button class="w-full sm:w-auto px-12 py-4 bg-primary-container text-[#000000] font-label-caps text-label-caps tracking-[0.15em] hover:bg-primary-fixed transition-colors duration-300" type="submit">
+                            SEND INQUIRY
+                        </button>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-surface-container-lowest w-full py-20 px-margin-desktop border-t border-outline-variant/20 flat no shadows flex flex-col md:flex-row justify-between items-center gap-8 max-w-container-max mx-auto">
+<div class="font-headline-sm text-headline-sm text-on-surface">
+            STUDIO
+        </div>
+<div class="flex gap-6 font-body-md text-body-md font-label-caps text-label-caps">
+<a class="text-on-surface-variant hover:text-on-surface hover:text-primary transition-colors duration-300 underline-offset-4 hover:underline" href="#">LinkedIn</a>
+<a class="text-on-surface-variant hover:text-on-surface hover:text-primary transition-colors duration-300 underline-offset-4 hover:underline" href="#">Dribbble</a>
+<a class="text-on-surface-variant hover:text-on-surface hover:text-primary transition-colors duration-300 underline-offset-4 hover:underline" href="#">Behance</a>
+<a class="text-on-surface-variant hover:text-on-surface hover:text-primary transition-colors duration-300 underline-offset-4 hover:underline" href="#">Instagram</a>
+</div>
+<div class="font-body-md text-body-md font-label-caps text-label-caps text-on-surface-variant">
+            © 2024 STUDIO. ALL RIGHTS RESERVED.
+        </div>
+</footer>
+<script>
+        // Simple header scroll effect
+        const nav = document.getElementById('main-nav');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-lg', 'bg-background/90');
+                nav.classList.remove('bg-background/80');
+            } else {
+                nav.classList.remove('shadow-lg', 'bg-background/90');
+                nav.classList.add('bg-background/80');
+            }
+        });
+    </script>
+</body></html>
